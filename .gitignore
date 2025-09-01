@@ -1,0 +1,17 @@
+# IDE files
+
+.vscode/
+.idea/
+.idea
+*.iml
+*.ipr
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.user
+*.userosscache
+*.sln.docstates
+*.pyc
